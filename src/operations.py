@@ -11,3 +11,9 @@ def subtract(a, b):
 def multiply(a, b):
     """Return the product of a and b."""
     return a * b
+
+def divide(a, b):
+    """Return the quotient of a and b. Raise ZeroDivisionError if b == 0."""
+    if b == 0:
+        raise ZeroDivisionError("division by zero")
+    return a / b
